@@ -16,8 +16,8 @@ window.SITE = {
   serviceArea: "Atendo em Lages, na Serra Catarinense e em outras cidades mediante consulta.",
 
   contact: {
-    whatsapp: "5549900000000",          // PLACEHOLDER: DDI+DDD+número, só dígitos
-    whatsappLabel: "(49) 90000-0000",   // PLACEHOLDER
+    whatsapp: "5549998130769",          // PLACEHOLDER: DDI+DDD+número, só dígitos
+    whatsappLabel: "(49) 99813-0769",   // PLACEHOLDER
     instagram: "alesantosfotografias",  // PLACEHOLDER: usuário sem @
     email: "contato@exemplo.com.br"     // PLACEHOLDER
   },
