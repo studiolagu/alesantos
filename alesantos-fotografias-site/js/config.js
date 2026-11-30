@@ -15,7 +15,7 @@ window.SITE = {
   city: "Lages",
   state: "SC",
   region: "Lages e Serra Catarinense",
-  serviceArea: "Lages, Serra Catarinense e região.",
+  serviceArea: "Registrando histórias por todo o Brasil.",
 
   contact: {
     whatsapp: "5549998130769",
