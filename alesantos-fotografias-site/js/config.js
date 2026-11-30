@@ -38,7 +38,7 @@ window.SITE = {
   categories: [
     { id: "casamento", label: "Casamento", short: "Casamento", formLabel: "Casamento" },
     { id: "15anos", label: "Aniversário de 15 anos", short: "15 Anos", formLabel: "Aniversário de 15 anos" },
-    { id: "externos", label: "Ensaios Externos e Pré-wedding", short: "Externos & Pré-wedding", formLabel: "Ensaios Externos e Pré-wedding" },
+    { id: "externos", label: "Pré-wedding e Casal", short: "Pré-wedding & Casal", formLabel: "Pré-wedding e Casal" },
     { id: "formatura", label: "Recepção de Formatura", short: "Formatura", formLabel: "Recepção de Formatura" },
     { id: "ensaios", label: "Ensaios: Gestante, Feminino e Corporativo", short: "Ensaios", formLabel: "Ensaios (Gestante, Feminino e Corporativo)" }
   ],
