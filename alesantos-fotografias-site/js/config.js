@@ -147,6 +147,30 @@ window.SITE = {
       subtitle: "Ensaios: Gestante, Feminino e Corporativo",
       src: "img/svc-retratos.webp",
       thumb: "img/svc-retratos.webp"
-    }
+    },
+    {
+      cat: "15anos",
+      featured: false,
+      title: "Aniversário de 15 anos",
+      subtitle: "Retratos marcantes e cobertura completa da noite",
+      src: "img/15anos1.jpg",
+      thumb: "img/15anos1.jpg"
+    },
+     {
+      cat: "15anos",
+      featured: false,
+      title: "Aniversário de 15 anos",
+      subtitle: "Retratos marcantes e cobertura completa da noite",
+      src: "img/15anos2.jpg",
+      thumb: "img/15anos2.jpg"
+    },
+   {
+      cat: "15anos",
+      featured: false,
+      title: "Aniversário de 15 anos",
+      subtitle: "Retratos marcantes e cobertura completa da noite",
+      src: "img/15anos3.jpg",
+      thumb: "img/15anos3.jpg"
+    },
   ]
 };
