@@ -510,6 +510,7 @@ h2 {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  min-width: 0;
 }
 
 .field.full,
@@ -535,7 +536,16 @@ textarea {
   background: var(--surface);
   color: var(--ink);
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
   transition: border-color .25s, box-shadow .25s;
+}
+
+input[type="date"] {
+  display: block;
+  -webkit-appearance: none;
+  appearance: none;
+  min-height: 46px;
 }
 
 textarea {
