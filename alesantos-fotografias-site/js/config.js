@@ -1,101 +1,152 @@
 /* ==========================================================
    CONFIGURAÇÃO CENTRAL — edite aqui para personalizar o site.
-   Tudo que está marcado como PLACEHOLDER deve ser substituído
-   por informações reais do(a) fotógrafo(a).
    ========================================================== */
 window.SITE = {
   brand: "Ale Santos",
   brandFull: "Ale Santos Fotografias",
-  logo: "img/logo.png",            // logo escuro (menu). Vazio = usa o nome em texto
-  logoLight: "img/logo-light.png", // logo branco (rodapé)
+  logo: "img/logo-light.png",      // logo claro para o tema escuro
+  logoLight: "img/logo-light.png",
   favicon: "img/favicon.png",
-  tagline:"Mais do que fotografias, histórias que merecem ser lembradas.",
+
+  /* PLACEHOLDER: substitua pela frase escolhida pelo Ale Santos */
+  heroHeadline: "Mais do que fotografias, <em>histórias </em> que merecem ser lembradas.",
+  tagline: "Fotografia autoral com contraste, sensibilidade e verdade.",
+
   city: "Lages",
   state: "SC",
-  region: "Lages e região serrana de Santa Catarina",
-  serviceArea: "Atendo em Lages, na Serra Catarinense e em outras cidades mediante consulta.",
+  region: "Lages e Serra Catarinense",
+  serviceArea: "Lages, Serra Catarinense e região.",
 
   contact: {
-    whatsapp: "5549998130769",          // PLACEHOLDER: DDI+DDD+número, só dígitos
-    whatsappLabel: "(49) 99813-0769",   // PLACEHOLDER
-    instagram: "alesantosfotografias",  // PLACEHOLDER: usuário sem @
-    email: "contato@exemplo.com.br"     // PLACEHOLDER
+    whatsapp: "5549998130769",
+    whatsappLabel: "(49) 99813-0769",
+    instagram: "alesantosfotografias",
+    /* PLACEHOLDER: cole aqui o link exato da Área do Cliente (Alboom Proof) */
+    clientAreaUrl: "https://alboomproof.com/"
   },
 
-  /* Cores (aplicadas como variáveis CSS) */
+  /* Tema Escuro (Dark Mode) — alto contraste e sombras */
   colors: {
-    bg: "#f4f2ee",
-    ink: "#161616",
-    sage: "#7d8b80",
-    soft: "#e7e4dd"
+    bg: "#0b0b0d",
+    surface: "#141417",
+    ink: "#f3f1ed",
+    muted: "#9e9a92",
+    accent: "#c8b79f"
   },
 
-  /* Se "src" ficar vazio, é gerada uma imagem demonstrativa.
-     Para usar fotos reais: src: "img/casamento-01.jpg" */
+  /* Ordem de prioridade dos serviços (portfólio + formulário) */
   categories: [
-    { id: "casamentos", label: "Casamentos" },
-    { id: "ensaios", label: "Ensaios individuais" },
-    { id: "familias", label: "Famílias" },
-    { id: "eventos", label: "Eventos" },
-    { id: "retratos", label: "Retratos profissionais" },
-    { id: "moda", label: "Moda e editorial" },
-    { id: "produtos", label: "Produtos e publicidade" }
+    { id: "casamento", label: "Casamento", short: "Casamento", formLabel: "Casamento" },
+    { id: "15anos", label: "Aniversário de 15 anos", short: "15 Anos", formLabel: "Aniversário de 15 anos" },
+    { id: "externos", label: "Ensaios Externos e Pré-wedding", short: "Externos & Pré-wedding", formLabel: "Ensaios Externos e Pré-wedding" },
+    { id: "formatura", label: "Recepção de Formatura", short: "Formatura", formLabel: "Recepção de Formatura" },
+    { id: "ensaios", label: "Ensaios: Gestante, Feminino e Corporativo", short: "Ensaios", formLabel: "Ensaios (Gestante, Feminino e Corporativo)" }
   ],
 
-  heroImage: "img/hero.webp",          // foto principal desktop (paisagem, ~2400px)
-  heroImageMobile: "img/hero-m.webp",  // versão para celular (retrato). Vazio = usa a de desktop
-  heroPosition: "center 60%",          // enquadramento no desktop
-  heroPositionMobile: "45% center",    // enquadramento no celular
-  aboutImage: "img/retrato_ale.jpg",  // retrato do(a) fotógrafo(a)
+  heroImage: "img/hero.webp",
+  heroImageMobile: "img/hero-m.webp",
+  heroPosition: "center 55%",
+  heroPositionMobile: "45% center",
+  aboutImage: "img/retrato_ale.jpg",
 
-  /* ratio: tall | portrait (retrato) | wide (paisagem) | square — define o filtro de orientação
-     src = foto grande (lightbox) | thumb = miniatura do grid | project = nome do projeto (opcional) */
+  /* Portfólio na ordem de prioridade dos serviços */
   portfolio: [
-    { cat: "casamentos", ratio: "tall", project: "", title: "Cerimônia sob arco de flores", src: "img/casamento-arco.webp", thumb: "img/casamento-arco-thumb.webp" },
-    { cat: "ensaios", ratio: "tall", project: "", title: "Ensaio de casal no pinheiral", src: "img/pinheiral.webp", thumb: "img/pinheiral-thumb.webp" },
-    { cat: "familias", ratio: "tall", project: "", title: "Ensaio gestante", src: "img/gestante.webp", thumb: "img/gestante-thumb.webp" },
-    { cat: "eventos", ratio: "tall", project: "", title: "Evento social", src: "img/debutante.webp", thumb: "img/debutante-thumb.webp" },
-    { cat: "casamentos", ratio: "tall", project: "", title: "Noivos na cidade", src: "img/casal-rua.webp", thumb: "img/casal-rua-thumb.webp" },
-    { cat: "ensaios", ratio: "tall", project: "", title: "Ensaio com estrelinha", src: "img/sparkler.webp", thumb: "img/sparkler-thumb.webp" },
-    { cat: "casamentos", ratio: "tall", project: "", title: "Casamento à noite", src: "img/casamento-noite.webp", thumb: "img/casamento-noite-thumb.webp" },
-    { cat: "moda", ratio: "tall", project: "", title: "Editorial vestido verde", src: "img/vestido-verde.webp", thumb: "img/vestido-verde-thumb.webp" },
-    { cat: "ensaios", ratio: "tall", project: "", title: "Ensaio com cavalos", src: "img/cavalos.webp", thumb: "img/cavalos-thumb.webp" },
-    { cat: "casamentos", ratio: "tall", project: "", title: "Abraço dos noivos", src: "img/casamento-abraco.webp", thumb: "img/casamento-abraco-thumb.webp" }
-  ],
-
-  services: [
-    { name: "Casamentos", desc: "Cobertura sensível de cerimônia e celebração, do making of aos últimos momentos da festa.", includes: ["Detalhes a combinar no orçamento"], src: "img/svc-casamentos.webp" },
-    { name: "Ensaios individuais", desc: "Sessões com direção leve para você se sentir à vontade e aparecer do seu jeito.", includes: ["Detalhes a combinar no orçamento"], src: "img/svc-ensaios.webp" },
-    { name: "Famílias", desc: "Registros naturais de vínculos, afeto e rotinas que merecem ser guardados.", includes: ["Detalhes a combinar no orçamento"], src: "img/svc-familias.webp" },
-    { name: "Eventos", desc: "Cobertura de aniversários, formaturas e eventos corporativos com olhar atento.", includes: ["Detalhes a combinar no orçamento"], src: "img/svc-eventos.webp" },
-    { name: "Retratos profissionais", desc: "Imagens para perfis, sites e redes que transmitem confiança e personalidade.", includes: ["Detalhes a combinar no orçamento"], src: "img/svc-retratos.webp" },
-    { name: "Moda, produtos e publicidade", desc: "Fotografia editorial e comercial para marcas e criadores.", includes: ["Detalhes a combinar no orçamento"], src: "img/svc-moda.webp" }
-  ],
-
-  differentials: [
-    { title: "Atendimento personalizado", text: "Cada projeto começa com uma conversa para entender o que importa para você." },
-    { title: "Direção durante o ensaio", text: "Orientação tranquila para você ficar à vontade diante da câmera." },
-    { title: "Equipamento profissional", text: "Recursos adequados para cada tipo de luz e ambiente." },
-    { title: "Tratamento cuidadoso", text: "Edição com critério, respeitando o estilo e a naturalidade das imagens." },
-    { title: "Entrega em alta qualidade", text: "Fotografias finalizadas e prontas para guardar, imprimir e compartilhar." },
-    { title: "Compromisso com cada projeto", text: "Atenção aos detalhes do primeiro contato à entrega final." }
-  ],
-
-  /* DEMONSTRATIVOS — substitua por depoimentos reais */
-  testimonials: [
-    { text: "Depoimento demonstrativo: aqui entrará o relato real de um cliente sobre a experiência.", name: "Nome do cliente", type: "Casamento", demo: true },
-    { text: "Depoimento demonstrativo: substitua este texto por uma avaliação autêntica.", name: "Nome do cliente", type: "Ensaio individual", demo: true },
-    { text: "Depoimento demonstrativo: ideal para destacar atendimento, entrega e resultado.", name: "Nome do cliente", type: "Família", demo: true }
-  ],
-
-  /* Respostas editáveis — sem condições comerciais inventadas */
-  faq: [
-    { q: "Como funciona o agendamento?", a: "Você entra em contato pelo formulário ou WhatsApp, conversamos sobre o projeto e confirmamos data e detalhes. (Editar com o processo real.)" },
-    { q: "Com quanto tempo de antecedência devo contratar?", a: "Informe a data prevista no formulário e verificamos a disponibilidade. (Editar com a orientação real.)" },
-    { q: "Como recebo as fotografias?", a: "A forma de entrega é combinada durante o orçamento. (Editar com o processo real.)" },
-    { q: "Qual é o prazo de entrega?", a: "O prazo varia conforme o tipo de trabalho e é informado no orçamento. (Editar com o prazo real.)" },
-    { q: "Você atende em outras cidades?", a: "Sim, consulte disponibilidade e condições de deslocamento pelo contato. (Editar conforme a realidade.)" },
-    { q: "Como funciona o pagamento?", a: "As formas de pagamento são apresentadas junto ao orçamento. (Editar com as condições reais.)" },
-    { q: "Como posso solicitar um orçamento?", a: "Preencha o formulário nesta página ou chame no WhatsApp. O contato é sem compromisso." }
+    {
+      cat: "casamento",
+      featured: true,
+      title: "Casamento",
+      subtitle: "Cerimônia, emoção e celebração com contraste e verdade",
+      src: "img/casamento-noite.webp",
+      thumb: "img/casamento-noite-thumb.webp"
+    },
+    {
+      cat: "15anos",
+      featured: true,
+      title: "Aniversário de 15 anos",
+      subtitle: "Retratos marcantes e cobertura completa da noite",
+      src: "img/debutante.webp",
+      thumb: "img/debutante-thumb.webp"
+    },
+    {
+      cat: "externos",
+      featured: true,
+      title: "Externos & Pré-wedding",
+      subtitle: "Ensaios ao ar livre com luz natural e direção leve",
+      src: "img/pinheiral.webp",
+      thumb: "img/pinheiral-thumb.webp"
+    },
+    {
+      cat: "formatura",
+      featured: true,
+      title: "Recepção de Formatura",
+      subtitle: "A energia da conquista registrada nos mínimos detalhes",
+      src: "img/svc-eventos.webp",
+      thumb: "img/svc-eventos.webp"
+    },
+    {
+      cat: "ensaios",
+      featured: true,
+      title: "Gestante, Feminino & Corporativo",
+      subtitle: "Retratos autorais que valorizam sua essência",
+      src: "img/gestante.webp",
+      thumb: "img/gestante-thumb.webp"
+    },
+    {
+      cat: "casamento",
+      featured: true,
+      title: "Casamento ao Ar Livre",
+      subtitle: "Detalhes que transformam o grande dia em memória",
+      src: "img/casamento-arco.webp",
+      thumb: "img/casamento-arco-thumb.webp"
+    },
+    /* Fotos adicionais exibidas ao filtrar por categoria */
+    {
+      cat: "casamento",
+      featured: false,
+      title: "Noivos na Cidade",
+      subtitle: "Casamento",
+      src: "img/casal-rua.webp",
+      thumb: "img/casal-rua-thumb.webp"
+    },
+    {
+      cat: "casamento",
+      featured: false,
+      title: "Abraço dos Noivos",
+      subtitle: "Casamento",
+      src: "img/casamento-abraco.webp",
+      thumb: "img/casamento-abraco-thumb.webp"
+    },
+    {
+      cat: "externos",
+      featured: false,
+      title: "Ensaio com Sparkler",
+      subtitle: "Ensaios Externos e Pré-wedding",
+      src: "img/sparkler.webp",
+      thumb: "img/sparkler-thumb.webp"
+    },
+    {
+      cat: "externos",
+      featured: false,
+      title: "Ensaio com Cavalos",
+      subtitle: "Ensaios Externos e Pré-wedding",
+      src: "img/cavalos.webp",
+      thumb: "img/cavalos-thumb.webp"
+    },
+    {
+      cat: "ensaios",
+      featured: false,
+      title: "Ensaio Feminino",
+      subtitle: "Ensaios: Gestante, Feminino e Corporativo",
+      src: "img/vestido-verde.webp",
+      thumb: "img/vestido-verde-thumb.webp"
+    },
+    {
+      cat: "ensaios",
+      featured: false,
+      title: "Retrato Corporativo",
+      subtitle: "Ensaios: Gestante, Feminino e Corporativo",
+      src: "img/svc-retratos.webp",
+      thumb: "img/svc-retratos.webp"
+    }
   ]
 };
