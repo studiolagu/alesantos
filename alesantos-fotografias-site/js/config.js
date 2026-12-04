@@ -112,8 +112,8 @@ window.SITE = {
     {
       cat: "casamento",
       featured: true,
-      title: "Casamento ao Ar Livre",
-      subtitle: "Detalhes que transformam o grande dia em memória",
+      title: "",
+      subtitle: "Casamento ao Ar Livre",
       src: cld("casamento-arco.webp", 1280),
       thumb: cld("casamento-arco.webp", 600)
     },
@@ -180,8 +180,8 @@ window.SITE = {
     {
       cat: "ensaios",
       featured: false,
-      title: "Retrato Corporativo",
-      subtitle: "Ensaios: Gestante, Feminino e Corporativo",
+      title: "",
+      subtitle: "Retrato Corporativo",
       src: cld("svc-retratos.webp", 1280),
       thumb: cld("svc-retratos.webp", 600)
     },
