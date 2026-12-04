@@ -98,8 +98,8 @@ window.SITE = {
       featured: true,
       title: "Recepção de Formatura",
       subtitle: "A energia da conquista registrada nos mínimos detalhes",
-      src: cld("svc-eventos.webp", 1280),
-      thumb: cld("svc-eventos.webp", 600)
+      src: cld("15063fc9-da9c-47a7-9f62-25336d1efa58.jpg", 1280),
+      thumb: cld("15063fc9-da9c-47a7-9f62-25336d1efa58.jpg", 600)
     },
     {
       cat: "ensaios",
@@ -153,10 +153,10 @@ window.SITE = {
     {
       cat: "ensaios",
       featured: false,
-      title: "Ensaio Feminino",
-      subtitle: "Ensaios: Gestante, Feminino e Corporativo",
-      src: cld("vestido-verde.webp", 1600),
-      thumb: cld("vestido-verde.webp", 800)
+      title: "",
+      subtitle: "",
+      src: cld("1f8bedfd-eaec-4f9e-b349-0ca4d3c53193.jpg", 1280),
+      thumb: cld("1f8bedfd-eaec-4f9e-b349-0ca4d3c53193.jpg", 600)
     },
     {
       cat: "ensaios",
