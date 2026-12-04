@@ -10,7 +10,9 @@ const CLOUD_FOLDER = "";       // ex: "ale-santos/" (deixe "" se subir direto na
  * @param {number} [width] - largura máxima em pixels (opcional)
  */
 const cld = (file, width) => {
-  const params = width ? `f_auto,q_auto,w_${width}` : "f_auto,q_auto";
+  const params = width
+    ? `f_auto,q_auto:eco,w_${width},c_limit`
+    : "f_auto,q_auto:eco";
   return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/${params}/${CLOUD_FOLDER}${file}`;
 };
 
