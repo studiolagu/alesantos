@@ -121,17 +121,17 @@ window.SITE = {
     {
       cat: "casamento",
       featured: false,
-      title: "Noivos na Cidade",
+      title: "",
       subtitle: "Casamento",
-      src: cld("casal-rua.webp", 12800),
+      src: cld("casal-rua.webp", 1280),
       thumb: cld("casal-rua.webp", 600)
     },
     {
       cat: "casamento",
       featured: false,
-      title: "Abraço dos Noivos",
+      title: "",
       subtitle: "Casamento",
-      src: cld("casamento-abraco.webp", 1600),
+      src: cld("casamento-abraco.webp", 1280),
       thumb: cld("casamento-abraco.webp", 800)
     },
     {
@@ -169,24 +169,24 @@ window.SITE = {
     {
       cat: "15anos",
       featured: false,
-      title: "Aniversário de 15 anos",
-      subtitle: "Retratos marcantes e cobertura completa da noite",
+      title: "",
+      subtitle: "Aniversário de 15 anos",
       src: cld("15anos1.jpg", 1280),
       thumb: cld("15anos1.jpg", 800)
     },
     {
       cat: "15anos",
       featured: false,
-      title: "Aniversário de 15 anos",
-      subtitle: "Retratos marcantes e cobertura completa da noite",
+      title: "",
+      subtitle: "Aniversário de 15 anos",
       src: cld("15anos2.jpg", 1600),
       thumb: cld("15anos2.jpg", 800)
     },
     {
       cat: "15anos",
       featured: false,
-      title: "Aniversário de 15 anos",
-      subtitle: "Retratos marcantes e cobertura completa da noite",
+      title: "",
+      subtitle: "Aniversário de 15 anos",
       src: cld("15anos3.jpg", 1600),
       thumb: cld("15anos3.jpg", 800)
     }
