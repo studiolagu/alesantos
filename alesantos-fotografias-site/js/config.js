@@ -1,4 +1,20 @@
 /* ==========================================================
+   CONFIGURAÇÃO DO CLOUDINARY — edite apenas estas 2 linhas
+   ========================================================== */
+const CLOUD_NAME = "tajfoj84"; // troque pelo seu cloud_name se necessário
+const CLOUD_FOLDER = "";       // ex: "ale-santos/" (deixe "" se subir direto na raiz)
+
+/**
+ * Gera URL otimizada do Cloudinary (WebP/AVIF automático + compressão + redimensionamento)
+ * @param {string} file - nome do arquivo no Cloudinary (ex: "hero.webp")
+ * @param {number} [width] - largura máxima em pixels (opcional)
+ */
+const cld = (file, width) => {
+  const params = width ? `f_auto,q_auto,w_${width}` : "f_auto,q_auto";
+  return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/${params}/${CLOUD_FOLDER}${file}`;
+};
+
+/* ==========================================================
    CONFIGURAÇÃO CENTRAL — edite aqui para personalizar o site.
    ========================================================== */
 window.SITE = {
@@ -22,7 +38,7 @@ window.SITE = {
     whatsappLabel: "(49) 99813-0769",
     instagram: "alesantosfotografias",
     /* PLACEHOLDER: cole aqui o link exato da Área do Cliente (Alboom Proof) */
-    clientAreaUrl: "https://alboomproof.com/"
+    // clientAreaUrl: "https://alboomproof.com/"
   },
 
   /* Tema Escuro (Dark Mode) — alto contraste e sombras */
@@ -43,11 +59,11 @@ window.SITE = {
     { id: "ensaios", label: "Ensaios: Gestante, Feminino e Corporativo", short: "Ensaios", formLabel: "Ensaios (Gestante, Feminino e Corporativo)" }
   ],
 
-  heroImage: "img/hero.webp",
-  heroImageMobile: "img/hero-m.webp",
+  heroImage: cld("hero.webp", 1920),
+  heroImageMobile: cld("hero-m.webp", 1080),
   heroPosition: "center 55%",
   heroPositionMobile: "45% center",
-  aboutImage: "img/retrato_ale.jpg",
+  aboutImage: cld("retrato_ale.jpg", 900),
 
   /* Portfólio na ordem de prioridade dos serviços */
   portfolio: [
