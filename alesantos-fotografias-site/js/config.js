@@ -17,7 +17,7 @@ const cld = (file, width) => {
 };
 
 /* ==========================================================
-   CONFIGURAÇÃO CENTRAL — edite aqui para personalizar o site.
+   CONFIGURAÇÃO CENTRAL 
    ========================================================== */
 window.SITE = {
   brand: "Ale Santos",
@@ -72,40 +72,40 @@ window.SITE = {
     {
       cat: "casamento",
       featured: true,
-      title: "Casamento",
-      subtitle: "Cerimônia, emoção e celebração com contraste e verdade",
+      title: "",
+      subtitle: "Casamento",
       src: cld("casamento-noite.webp", 1280),
       thumb: cld("casamento-noite.webp", 800)
     },
     {
       cat: "15anos",
       featured: true,
-      title: "Aniversário de 15 anos",
-      subtitle: "Retratos marcantes e cobertura completa da noite",
-      src: cld("15anos1.jpg", 1280),
-      thumb: cld("15anos1.jpg", 600)
+      title: "",
+      subtitle: "Aniversário de 15 anos",
+      src: cld("15anos3.jpg", 1280),
+      thumb: cld("15anos3.jpg", 600)
     },
     {
       cat: "externos",
       featured: true,
-      title: "Externos & Pré-wedding",
-      subtitle: "Ensaios ao ar livre com luz natural e direção leve",
+      title: "",
+      subtitle: "Externos & Pré-wedding",
       src: cld("pinheiral.webp", 1280),
       thumb: cld("pinheiral.webp", 600)
     },
     {
       cat: "formatura",
       featured: true,
-      title: "Recepção de Formatura",
-      subtitle: "A energia da conquista registrada nos mínimos detalhes",
+      title: "",
+      subtitle: "Recepção de Formatura",
       src: cld("15063fc9-da9c-47a7-9f62-25336d1efa58.jpg", 1280),
       thumb: cld("15063fc9-da9c-47a7-9f62-25336d1efa58.jpg", 600)
     },
     {
       cat: "ensaios",
       featured: true,
-      title: "Gestante, Feminino & Corporativo",
-      subtitle: "Retratos autorais que valorizam sua essência",
+      title: "",
+      subtitle: "Gestante",
       src: cld("gestante.webp", 1280),
       thumb: cld("gestante.webp", 600)
     },
@@ -118,6 +118,7 @@ window.SITE = {
       thumb: cld("casamento-arco.webp", 600)
     },
     /* Fotos adicionais exibidas ao filtrar por categoria */
+      /* casamento */
     {
       cat: "casamento",
       featured: false,
@@ -134,29 +135,47 @@ window.SITE = {
       src: cld("casamento-abraco.webp", 1280),
       thumb: cld("casamento-abraco.webp", 800)
     },
+      /* casal e pre wedding */
     {
       cat: "externos",
       featured: false,
-      title: "Ensaio com Sparkler",
-      subtitle: "Ensaios Externos e Pré-wedding",
-      src: cld("sparkler.webp", 1600),
-      thumb: cld("sparkler.webp", 800)
+      title: "",
+      subtitle: "Casal",
+      src: cld("281aaefb-24bc-4a68-b28a-8946eba3b6cc.jpg", 1600),
+      thumb: cld("281aaefb-24bc-4a68-b28a-8946eba3b6cc.jpg", 800)
     },
     {
       cat: "externos",
       featured: false,
-      title: "Ensaio com Cavalos",
-      subtitle: "Ensaios Externos e Pré-wedding",
+      title: "",
+      subtitle: "Pré-wedding",
       src: cld("cavalos.webp", 1600),
       thumb: cld("cavalos.webp", 800)
     },
     {
+      cat: "externos",
+      featured: false,
+      title: "",
+      subtitle: "Casal",
+      src: cld("d7047e25-9343-4381-bcd0-7224108f7d71.jpg", 1600),
+      thumb: cld("d7047e25-9343-4381-bcd0-7224108f7d71.jpg", 800)
+    },
+      /* ensaios */
+    {
       cat: "ensaios",
       featured: false,
       title: "",
-      subtitle: "",
+      subtitle: "Individual",
       src: cld("1f8bedfd-eaec-4f9e-b349-0ca4d3c53193.jpg", 1280),
       thumb: cld("1f8bedfd-eaec-4f9e-b349-0ca4d3c53193.jpg", 600)
+    },
+   {
+      cat: "ensaios",
+      featured: false,
+      title: "",
+      subtitle: "Individual",
+      src: cld("5d6ed862-d33b-4e0a-856d-2b221d9d79bf.jpg", 1280),
+      thumb: cld("5d6ed862-d33b-4e0a-856d-2b221d9d79bf.jpg", 600)
     },
     {
       cat: "ensaios",
@@ -166,6 +185,7 @@ window.SITE = {
       src: cld("svc-retratos.webp", 1280),
       thumb: cld("svc-retratos.webp", 600)
     },
+     /* aniversario */
     {
       cat: "15anos",
       featured: false,
