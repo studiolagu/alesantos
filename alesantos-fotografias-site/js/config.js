@@ -74,7 +74,7 @@ window.SITE = {
       featured: true,
       title: "Casamento",
       subtitle: "Cerimônia, emoção e celebração com contraste e verdade",
-      src: cld("casamento-noite.webp", 1600),
+      src: cld("casamento-noite.webp", 1280),
       thumb: cld("casamento-noite.webp", 800)
     },
     {
@@ -82,40 +82,40 @@ window.SITE = {
       featured: true,
       title: "Aniversário de 15 anos",
       subtitle: "Retratos marcantes e cobertura completa da noite",
-      src: cld("debutante.webp", 1600),
-      thumb: cld("debutante.webp", 800)
+      src: cld("15anos1.jpg", 1280),
+      thumb: cld("15anos1.jpg", 600)
     },
     {
       cat: "externos",
       featured: true,
       title: "Externos & Pré-wedding",
       subtitle: "Ensaios ao ar livre com luz natural e direção leve",
-      src: cld("pinheiral.webp", 1600),
-      thumb: cld("pinheiral.webp", 800)
+      src: cld("pinheiral.webp", 1280),
+      thumb: cld("pinheiral.webp", 600)
     },
     {
       cat: "formatura",
       featured: true,
       title: "Recepção de Formatura",
       subtitle: "A energia da conquista registrada nos mínimos detalhes",
-      src: cld("svc-eventos.webp", 1600),
-      thumb: cld("svc-eventos.webp", 800)
+      src: cld("svc-eventos.webp", 1280),
+      thumb: cld("svc-eventos.webp", 600)
     },
     {
       cat: "ensaios",
       featured: true,
       title: "Gestante, Feminino & Corporativo",
       subtitle: "Retratos autorais que valorizam sua essência",
-      src: cld("gestante.webp", 1600),
-      thumb: cld("gestante.webp", 800)
+      src: cld("gestante.webp", 1280),
+      thumb: cld("gestante.webp", 600)
     },
     {
       cat: "casamento",
       featured: true,
       title: "Casamento ao Ar Livre",
       subtitle: "Detalhes que transformam o grande dia em memória",
-      src: cld("casamento-arco.webp", 1600),
-      thumb: cld("casamento-arco.webp", 800)
+      src: cld("casamento-arco.webp", 1280),
+      thumb: cld("casamento-arco.webp", 600)
     },
     /* Fotos adicionais exibidas ao filtrar por categoria */
     {
@@ -123,8 +123,8 @@ window.SITE = {
       featured: false,
       title: "Noivos na Cidade",
       subtitle: "Casamento",
-      src: cld("casal-rua.webp", 1600),
-      thumb: cld("casal-rua.webp", 800)
+      src: cld("casal-rua.webp", 12800),
+      thumb: cld("casal-rua.webp", 600)
     },
     {
       cat: "casamento",
@@ -163,15 +163,15 @@ window.SITE = {
       featured: false,
       title: "Retrato Corporativo",
       subtitle: "Ensaios: Gestante, Feminino e Corporativo",
-      src: cld("svc-retratos.webp", 1600),
-      thumb: cld("svc-retratos.webp", 800)
+      src: cld("svc-retratos.webp", 1280),
+      thumb: cld("svc-retratos.webp", 600)
     },
     {
       cat: "15anos",
       featured: false,
       title: "Aniversário de 15 anos",
       subtitle: "Retratos marcantes e cobertura completa da noite",
-      src: cld("15anos1.jpg", 1600),
+      src: cld("15anos1.jpg", 1280),
       thumb: cld("15anos1.jpg", 800)
     },
     {
