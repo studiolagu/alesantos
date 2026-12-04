@@ -156,11 +156,27 @@ window.SITE = {
       cat: "externos",
       featured: false,
       title: "",
+      subtitle: "Pré-wedding",
+      src: cld("50492a23-5416-44f0-be7a-8ff7d2ffa4aa.jpg", 1600),
+      thumb: cld("50492a23-5416-44f0-be7a-8ff7d2ffa4aa.jpg", 800)
+    },
+    {
+      cat: "externos",
+      featured: false,
+      title: "",
       subtitle: "Casal",
       src: cld("d7047e25-9343-4381-bcd0-7224108f7d71.jpg", 1600),
       thumb: cld("d7047e25-9343-4381-bcd0-7224108f7d71.jpg", 800)
     },
       /* ensaios */
+    {
+      cat: "ensaios",
+      featured: false,
+      title: "",
+      subtitle: "Gestante",
+      src: cld("325dc8dc-ef35-4994-9c0c-8176accbf280.jpg", 1280),
+      thumb: cld("325dc8dc-ef35-4994-9c0c-8176accbf280.jpg", 600)
+    },
     {
       cat: "ensaios",
       featured: false,
@@ -181,7 +197,7 @@ window.SITE = {
       cat: "ensaios",
       featured: false,
       title: "",
-      subtitle: "Retrato Corporativo",
+      subtitle: "Individual",
       src: cld("svc-retratos.webp", 1280),
       thumb: cld("svc-retratos.webp", 600)
     },
