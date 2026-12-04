@@ -65,55 +65,55 @@ window.SITE = {
   heroPositionMobile: "45% center",
   aboutImage: cld("retrato_ale.jpg", 900),
 
-  /* Portfólio na ordem de prioridade dos serviços */
+   /* Portfólio na ordem de prioridade dos serviços */
   portfolio: [
     {
       cat: "casamento",
       featured: true,
       title: "Casamento",
       subtitle: "Cerimônia, emoção e celebração com contraste e verdade",
-      src: "img/casamento-noite.webp",
-      thumb: "img/casamento-noite-thumb.webp"
+      src: cld("casamento-noite.webp", 1600),
+      thumb: cld("casamento-noite.webp", 800)
     },
     {
       cat: "15anos",
       featured: true,
       title: "Aniversário de 15 anos",
       subtitle: "Retratos marcantes e cobertura completa da noite",
-      src: "img/debutante.webp",
-      thumb: "img/debutante-thumb.webp"
+      src: cld("debutante.webp", 1600),
+      thumb: cld("debutante.webp", 800)
     },
     {
       cat: "externos",
       featured: true,
       title: "Externos & Pré-wedding",
       subtitle: "Ensaios ao ar livre com luz natural e direção leve",
-      src: "img/pinheiral.webp",
-      thumb: "img/pinheiral-thumb.webp"
+      src: cld("pinheiral.webp", 1600),
+      thumb: cld("pinheiral.webp", 800)
     },
     {
       cat: "formatura",
       featured: true,
       title: "Recepção de Formatura",
       subtitle: "A energia da conquista registrada nos mínimos detalhes",
-      src: "img/svc-eventos.webp",
-      thumb: "img/svc-eventos.webp"
+      src: cld("svc-eventos.webp", 1600),
+      thumb: cld("svc-eventos.webp", 800)
     },
     {
       cat: "ensaios",
       featured: true,
       title: "Gestante, Feminino & Corporativo",
       subtitle: "Retratos autorais que valorizam sua essência",
-      src: "img/gestante.webp",
-      thumb: "img/gestante-thumb.webp"
+      src: cld("gestante.webp", 1600),
+      thumb: cld("gestante.webp", 800)
     },
     {
       cat: "casamento",
       featured: true,
       title: "Casamento ao Ar Livre",
       subtitle: "Detalhes que transformam o grande dia em memória",
-      src: "img/casamento-arco.webp",
-      thumb: "img/casamento-arco-thumb.webp"
+      src: cld("casamento-arco.webp", 1600),
+      thumb: cld("casamento-arco.webp", 800)
     },
     /* Fotos adicionais exibidas ao filtrar por categoria */
     {
@@ -121,72 +121,72 @@ window.SITE = {
       featured: false,
       title: "Noivos na Cidade",
       subtitle: "Casamento",
-      src: "img/casal-rua.webp",
-      thumb: "img/casal-rua-thumb.webp"
+      src: cld("casal-rua.webp", 1600),
+      thumb: cld("casal-rua.webp", 800)
     },
     {
       cat: "casamento",
       featured: false,
       title: "Abraço dos Noivos",
       subtitle: "Casamento",
-      src: "img/casamento-abraco.webp",
-      thumb: "img/casamento-abraco-thumb.webp"
+      src: cld("casamento-abraco.webp", 1600),
+      thumb: cld("casamento-abraco.webp", 800)
     },
     {
       cat: "externos",
       featured: false,
       title: "Ensaio com Sparkler",
       subtitle: "Ensaios Externos e Pré-wedding",
-      src: "img/sparkler.webp",
-      thumb: "img/sparkler-thumb.webp"
+      src: cld("sparkler.webp", 1600),
+      thumb: cld("sparkler.webp", 800)
     },
     {
       cat: "externos",
       featured: false,
       title: "Ensaio com Cavalos",
       subtitle: "Ensaios Externos e Pré-wedding",
-      src: "img/cavalos.webp",
-      thumb: "img/cavalos-thumb.webp"
+      src: cld("cavalos.webp", 1600),
+      thumb: cld("cavalos.webp", 800)
     },
     {
       cat: "ensaios",
       featured: false,
       title: "Ensaio Feminino",
       subtitle: "Ensaios: Gestante, Feminino e Corporativo",
-      src: "img/vestido-verde.webp",
-      thumb: "img/vestido-verde-thumb.webp"
+      src: cld("vestido-verde.webp", 1600),
+      thumb: cld("vestido-verde.webp", 800)
     },
     {
       cat: "ensaios",
       featured: false,
       title: "Retrato Corporativo",
       subtitle: "Ensaios: Gestante, Feminino e Corporativo",
-      src: "img/svc-retratos.webp",
-      thumb: "img/svc-retratos.webp"
+      src: cld("svc-retratos.webp", 1600),
+      thumb: cld("svc-retratos.webp", 800)
     },
     {
       cat: "15anos",
       featured: false,
       title: "Aniversário de 15 anos",
       subtitle: "Retratos marcantes e cobertura completa da noite",
-      src: "img/15anos1.jpg",
-      thumb: "img/15anos1.jpg"
+      src: cld("15anos1.jpg", 1600),
+      thumb: cld("15anos1.jpg", 800)
     },
-     {
+    {
       cat: "15anos",
       featured: false,
       title: "Aniversário de 15 anos",
       subtitle: "Retratos marcantes e cobertura completa da noite",
-      src: "img/15anos2.jpg",
-      thumb: "img/15anos2.jpg"
+      src: cld("15anos2.jpg", 1600),
+      thumb: cld("15anos2.jpg", 800)
     },
-   {
+    {
       cat: "15anos",
       featured: false,
       title: "Aniversário de 15 anos",
       subtitle: "Retratos marcantes e cobertura completa da noite",
-      src: "img/15anos3.jpg",
-      thumb: "img/15anos3.jpg"
-    },
+      src: cld("15anos3.jpg", 1600),
+      thumb: cld("15anos3.jpg", 800)
+    }
   ]
 };
