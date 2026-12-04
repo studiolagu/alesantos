@@ -75,7 +75,7 @@ window.SITE = {
       title: "",
       subtitle: "Casamento",
       src: cld("casamento-noite.webp", 1280),
-      thumb: cld("casamento-noite.webp", 800)
+      thumb: cld("casamento-noite.webp", 600)
     },
     {
       cat: "15anos",
@@ -133,7 +133,7 @@ window.SITE = {
       title: "",
       subtitle: "Casamento",
       src: cld("casamento-abraco.webp", 1280),
-      thumb: cld("casamento-abraco.webp", 800)
+      thumb: cld("casamento-abraco.webp", 600)
     },
       /* casal e pre wedding */
     {
@@ -141,32 +141,32 @@ window.SITE = {
       featured: false,
       title: "",
       subtitle: "Casal",
-      src: cld("281aaefb-24bc-4a68-b28a-8946eba3b6cc.jpg", 1600),
-      thumb: cld("281aaefb-24bc-4a68-b28a-8946eba3b6cc.jpg", 800)
+      src: cld("281aaefb-24bc-4a68-b28a-8946eba3b6cc.jpg", 1280),
+      thumb: cld("281aaefb-24bc-4a68-b28a-8946eba3b6cc.jpg", 600)
     },
     {
       cat: "externos",
       featured: false,
       title: "",
       subtitle: "Pré-wedding",
-      src: cld("cavalos.webp", 1600),
-      thumb: cld("cavalos.webp", 800)
+      src: cld("cavalos.webp", 1280),
+      thumb: cld("cavalos.webp", 600)
     },
     {
       cat: "externos",
       featured: false,
       title: "",
       subtitle: "Pré-wedding",
-      src: cld("50492a23-5416-44f0-be7a-8ff7d2ffa4aa.jpg", 1600),
-      thumb: cld("50492a23-5416-44f0-be7a-8ff7d2ffa4aa.jpg", 800)
+      src: cld("50492a23-5416-44f0-be7a-8ff7d2ffa4aa.jpg", 1280),
+      thumb: cld("50492a23-5416-44f0-be7a-8ff7d2ffa4aa.jpg", 600)
     },
     {
       cat: "externos",
       featured: false,
       title: "",
       subtitle: "Casal",
-      src: cld("d7047e25-9343-4381-bcd0-7224108f7d71.jpg", 1600),
-      thumb: cld("d7047e25-9343-4381-bcd0-7224108f7d71.jpg", 800)
+      src: cld("d7047e25-9343-4381-bcd0-7224108f7d71.jpg", 1280),
+      thumb: cld("d7047e25-9343-4381-bcd0-7224108f7d71.jpg", 600)
     },
       /* ensaios */
     {
@@ -208,23 +208,23 @@ window.SITE = {
       title: "",
       subtitle: "Aniversário de 15 anos",
       src: cld("15anos1.jpg", 1280),
-      thumb: cld("15anos1.jpg", 800)
+      thumb: cld("15anos1.jpg", 600)
     },
     {
       cat: "15anos",
       featured: false,
       title: "",
       subtitle: "Aniversário de 15 anos",
-      src: cld("15anos2.jpg", 1600),
-      thumb: cld("15anos2.jpg", 800)
+      src: cld("15anos2.jpg", 1280),
+      thumb: cld("15anos2.jpg", 600)
     },
     {
       cat: "15anos",
       featured: false,
       title: "",
       subtitle: "Aniversário de 15 anos",
-      src: cld("15anos3.jpg", 1600),
-      thumb: cld("15anos3.jpg", 800)
+      src: cld("15anos3.jpg", 1280),
+      thumb: cld("15anos3.jpg", 600)
     }
   ]
 };
