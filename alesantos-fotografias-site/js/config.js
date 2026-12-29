@@ -135,6 +135,38 @@ window.SITE = {
       src: cld("casamento-abraco.webp", 1280),
       thumb: cld("casamento-abraco.webp", 600)
     },
+    {
+      cat: "casamento",
+      featured: false,
+      title: "",
+      subtitle: "Casamento",
+      src: cld("casal_.webp", 1280),
+      thumb: cld("casal_.webp", 600)
+    },
+    {
+      cat: "casamento",
+      featured: false,
+      title: "",
+      subtitle: "Casamento",
+      src: cld("casal_porsche.webp", 1280),
+      thumb: cld("casal_porsche.webp", 600)
+    },
+    {
+      cat: "casamento",
+      featured: false,
+      title: "",
+      subtitle: "Casamento",
+      src: cld("casal_2.webp", 1280),
+      thumb: cld("casal_2.webp", 600)
+    },
+    {
+      cat: "casamento",
+      featured: false,
+      title: "",
+      subtitle: "Casamento",
+      src: cld("casal_veu_branco.webp", 1280),
+      thumb: cld("casal_veu_branco.webp", 600)
+    },
       /* casal e pre wedding */
     {
       cat: "externos",
