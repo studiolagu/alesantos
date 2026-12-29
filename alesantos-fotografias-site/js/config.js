@@ -22,9 +22,9 @@ const cld = (file, width) => {
 window.SITE = {
   brand: "Ale Santos",
   brandFull: "Ale Santos Fotografias",
-  logo: "img/logo-light.png",      // logo claro para o tema escuro
-  logoLight: "img/logo-light.png",
-  favicon: "img/favicon.png",
+  logo: cld("logo-light.png", 400),      // logo claro para o tema escuro
+  logoLight: cld("logo-light.png", 400),
+  favicon: cld("favicon.png", 64),
 
   /* PLACEHOLDER: substitua pela frase escolhida pelo Ale Santos */
   heroHeadline: "Mais do que fotografias, <em>histórias </em> que merecem ser lembradas.",
